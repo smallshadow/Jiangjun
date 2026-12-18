@@ -1,0 +1,13 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>將軍老屋翻修｜立面與空間</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#203a36;font:14px system-ui,"Microsoft JhengHei";background:radial-gradient(ellipse at 50% 42%,#fff,#e4e9e5);overflow:hidden}canvas,svg{position:fixed;inset:0;width:100%;height:100%}svg{pointer-events:none}header,nav,aside,footer,#status{position:fixed;z-index:1}header{top:26px;left:30px}small{font:bold 10px monospace;letter-spacing:2px;color:#517369}h1{font-size:23px;letter-spacing:2px;margin:4px 0}nav,aside,footer{display:flex;gap:4px;background:#fffffff2;box-shadow:0 4px 22px #243c3514;border:1px solid #fff;padding:6px;border-radius:15px}nav{top:26px;right:26px}button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;padding:10px 14px;border-radius:10px}button:hover{background:#edf2ef}.on,.on:hover{background:#20574d;color:white}aside{top:112px;left:28px;flex-direction:column}footer{bottom:30px;left:50%;transform:translateX(-50%);white-space:nowrap}#status{bottom:96px;left:50%;transform:translateX(-50%);background:#203932e6;color:white;border-radius:20px;padding:7px 15px;white-space:nowrap;font-size:12px}#clear{color:#ac5932}#key{position:fixed;bottom:25px;left:24px;font-size:12px;color:#50695e}
+@media(max-width:800px){header{top:13px;left:18px}h1{font-size:19px}nav{top:74px;right:50%;transform:translateX(50%);white-space:nowrap}button{padding:10px 11px;font-size:13px}aside{left:50%;transform:translateX(-50%);top:auto;bottom:calc(73px + env(safe-area-inset-bottom));flex-direction:row;white-space:nowrap}footer{bottom:calc(10px + env(safe-area-inset-bottom))}#status{bottom:calc(136px + env(safe-area-inset-bottom))}#key{display:none}}
+@media(max-height:520px){header,#key{display:none}nav{top:5px;right:8px;transform:none}aside{left:6px;top:6px;bottom:auto;transform:none;flex-direction:column}footer{bottom:6px}#status{bottom:65px}}
+</style>
+<header><small>JIANGJUN　/　RENOVATION</small><h1>將軍老屋翻修</h1></header>
+<nav><button class="on">全棟</button><button>1F</button><button>2F</button><button>3F</button><button>屋頂</button></nav>
+<aside><button>透視</button><button>俯視</button><button>正面</button><button>側面</button><button>復位</button></aside>
+<footer><button id="wall">透明牆</button><button id="dims">尺寸</button><button id="tape">量距</button><button id="clear">清除</button><button id="cover">掀頂</button></footer>
+<div id="key">拖曳旋轉　·　右鍵平移　·　滾輪縮放</div><div id="status">正在載入模型…</div>
+<canvas></canvas><svg></svg>
+<script src="three.js"></script><script src="controls.js"></script><script src="house.js"></script><script src="viewer.js?v=2"></script></html>
